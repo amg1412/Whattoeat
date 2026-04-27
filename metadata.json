@@ -1,0 +1,6 @@
+{
+  "name": "WhatToEat Pro",
+  "description": "A smart, context-aware food decision engine that learns your preferences and picks the perfect meal based on mood, rating, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
